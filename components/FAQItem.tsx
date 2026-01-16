@@ -13,7 +13,7 @@ export default function FAQItem({ question, answer }: Props) {
     <div className="border-b border-gray-200 pb-4">
       <button
         onClick={() => setOpen(!open)}
-        className="w-full flex justify-between items-center text-left font-medium text-gray-800 hover:text-orange-500 transition"
+        className="w-full flex justify-between items-center text-left font-bold text-gray-800 hover:text-orange-500 transition"
       >
         {question}
         <span
